@@ -1,0 +1,8 @@
+geopandas
+requests
+openpyxl
+exactextract
+rasterio
+pandas
+numpy
+matplotlib
