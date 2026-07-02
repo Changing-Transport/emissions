@@ -46,7 +46,22 @@ running.
 ## Data Sources
 
 - **EDGAR emissions data (country-level and gridded/sector `.nc` files):**
-  <!-- TODO: add EDGAR download link(s) here -->
+      - The download-ready countr/year dataset that was downloaded from https://edgar.jrc.ec.europa.eu/report_2025 (! Important, split the sheets as .csv to use them with the secript) 
+      
+      - Pixel-level data was extracted from: https://edgar.jrc.ec.europa.eu/gallery?release=v2025ghg&substance=GWP_100_AR5_GHG&sector=TOTALS 
+
+      - Pixel-level data for the transport sector was extracted from: https://edgar.jrc.ec.europa.eu/report_2025 (under Annual sector-specific gridmaps (1970-2024))
+      and used the datasets: 
+      1. Road Transport 1A3b: Road transportation .
+
+      2. Aviation 1A3a_LTO: Aviation landing and takeoff (emissions closest to the ground).1A3a_CDS: Aviation climbing and descent.
+      1A3a_CRS: Aviation cruise (high-altitude emissions).
+      1A3a_SPS: Aviation supersonic (a very small category, but technically separate).
+
+      3. Shipping: 1A3d: Shipping (Covers both domestic navigation and international marine bunkers).
+
+      4. Rail and Other Transport: 1A3c+1A3e: Railways, pipelines, and off-road transport (This includes diesel trains, compressor stations for gas pipelines, and certain off-road vehicles not accounted for in agriculture/industry).
+
 
 - **UN administrative boundaries (country geometries):**
   <!-- TODO: add UN Geoportal / ArcGIS REST link here -->
