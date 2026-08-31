@@ -50,8 +50,8 @@ running.
       
       - Pixel-level data was extracted from: https://edgar.jrc.ec.europa.eu/gallery?release=v2025ghg&substance=GWP_100_AR5_GHG&sector=TOTALS 
 
-      - Pixel-level data for the transport sector was extracted from: https://edgar.jrc.ec.europa.eu/report_2025 (under Annual sector-specific gridmaps (1970-2024))
-      and used the datasets: 
+      - Pixel-level data for the transport sector was extracted from: https://edgar.jrc.ec.europa.eu/report_2025 (under Annual sector-specific gridmaps (1970-2024)) and used the datasets: 
+
       1. Road Transport 1A3b: Road transportation .
 
       2. Aviation 1A3a_LTO: Aviation landing and takeoff (emissions closest to the ground).1A3a_CDS: Aviation climbing and descent.
